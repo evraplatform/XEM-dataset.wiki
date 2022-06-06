@@ -22,9 +22,11 @@ This means that there are 100 = 5(steps of the motion)*4(basic emotion)*5(repeti
 So in total we have 1000=10 X 100 videos.
 
 In the [**XEM dataset**](https://entrepot.ibisc.univ-evry.fr/f/7ad3192f97ef469faf4b/), you will find a  5 X 10 X 20 'short videos', where:
-5 = The number of actions(a).
-10 = The number of participants(p).
-20 = The number of repetition(e).
+* 5 = the number of actions (a),
+* 10 = the number of participants(p), 
+* 20 = the number of repetition(e)
+
+The 20 repetitions may be divided into 5 repetitions for one of the 4 basic emotions:
 	* The first 5 examples are related to Anger emotion
 	* the second 5 examples are related to Neutrality emotion
 	* the third 5 repetitions are related to Happiness
