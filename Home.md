@@ -27,10 +27,11 @@ In the [**XEM dataset**](https://entrepot.ibisc.univ-evry.fr/f/7ad3192f97ef469fa
 * 20 = the number of repetition(e)
 
 The 20 repetitions may be divided into 5 repetitions for one of the 4 basic emotions:
-	* The first 5 examples are related to Anger emotion
-	* the second 5 examples are related to Neutrality emotion
-	* the third 5 repetitions are related to Happiness
-	* and the last 5 examples are related to Sadness.
+* The first 5 examples are related to Anger emotion,
+* the second 5 examples are related to Neutrality emotion,
+* the third 5 repetitions are related to Happiness,
+* and the last 5 examples are related to Sadness.
+
 The information of each video can be read by Data{a,p,e} in Matlab.
 In each example,
 * the first column shows the time,
