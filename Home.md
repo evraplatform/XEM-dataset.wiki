@@ -30,8 +30,10 @@ In the [**XEM dataset**](https://entrepot.ibisc.univ-evry.fr/f/7ad3192f97ef469fa
 	* the third 5 repetitions are related to Happiness
 	* and the last 5 examples are related to Sadness.
 The information of each video can be read by Data{a,p,e} in Matlab.
-In each example, the first column shows the time, columns 2 to 70 for the three-dimensional coordinates of each joint of the body,
- the next 69 columns for the velocity of the joint,
- the third 69 columns for the angular velocity of the joint,
- the fourth 66 columns for the Euler angles 
- and the last three columns show the center of mass of each movement.
+In each example,
+* the first column shows the time,
+* columns 2 to 70 for show the three-dimensional coordinates of each joint of the body,
+* the next 69 columns show the three-dimensional linear velocity of the joint,
+* the third 69 columns show the three-dimensional angular velocity of the joint,
+* the fourth 66 columns for the show the three-dimensional Euler angles,
+* and the last three columns show the center of mass of each movement.
