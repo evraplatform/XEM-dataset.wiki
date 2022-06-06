@@ -1,6 +1,7 @@
 Welcome to the XEM-dataset wiki!
 
 This dataset is a dataset for detecting emotions from body movements while performing a certain action. Its environment is MATLAB.
+It may be downloaded [here](https://entrepot.ibisc.univ-evry.fr/f/7ad3192f97ef469faf4b/)
 
 This dataset consists of movements linked with 5 actions called:
 1. dancing,
@@ -20,7 +21,7 @@ Each participant were asked to repeat each of the 5 gestures 5 times with a spec
 This means that there are 100 = 5(steps of the motion)*4(basic emotion)*5(repetition) videos for each participant.
 So in total we have 1000=10 X 100 videos.
 
-In the[XEM dataset](https://entrepot.ibisc.univ-evry.fr/f/7ad3192f97ef469faf4b/), you will find a  5 X 10 X 20 'short videos', where:
+In the [XEM dataset](https://entrepot.ibisc.univ-evry.fr/f/7ad3192f97ef469faf4b/), you will find a  5 X 10 X 20 'short videos', where:
 5 = The number of actions(a).
 10 = The number of participants(p).
 20 = The number of repetition(e).
