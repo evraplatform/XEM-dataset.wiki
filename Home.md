@@ -15,12 +15,12 @@ Each gesture is performed with 4 different emotions:
 3. Happiness,
 4. Sadness.
 
-Ten participants, Masters and PhD students from University of Evry Val d'Essonne chave contributed to the billduilg of this dataset.
+10 participants, Masters and PhD students from University of Evry Val d'Essonne chave contributed to the billduilg of this dataset.
 Each participant were asked to repeat each of the 5 gestures 5 times with a specific basic emotion. 
 This means that there are 100 = 5(steps of the motion)*4(basic emotion)*5(repetition) videos for each participant.
-So in total we have 1000=10*10 videos.
+So in total we have 1000=10 X 100 videos.
 
-In the attached file you will find a  5*10*20 .mat file.
+In the[XEM dataset](https://entrepot.ibisc.univ-evry.fr/f/7ad3192f97ef469faf4b/), you will find a  5 X 10 X 20 'short videos', where:
 5 = The number of actions(a).
 10 = The number of participants(p).
 20 = The number of repetition(e).
