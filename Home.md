@@ -18,7 +18,7 @@ For each category of movement, we captured motions with **neutral** emotion, as 
 # XEM dataset building #
 
 ## Data capture ##
-The 17 XSens MVN wireless motion trackers (orange) applied on the body (see figure) create the data on which the XEM dataset is constituted. They are attached to the feet, lower legs, upper legs, pelvis, sternum, shoulders, head, upper arms, fore arms and hands.
+The 17 XSens MVN Awinda wireless motion trackers (orange) applied on the body (see figure) create the data on which the XEM dataset is constituted. They are attached to the feet, lower legs, upper legs, pelvis, sternum, shoulders, head, upper arms, fore arms and hands. "Xsens MVN tracks the motion of the human body defined with a biomechanical model consisting of 23 segments, being the pelvis, L5(o), L3(o), T12(o), T8, neck(o), head, shoulders, upper arms, lower arms, hands, upper legs, lower legs, feet and toes(o). The segments indicated with a (o) do not have a sensor attached and their movement is estimated by combining the information of connected segments and the biomechanical model." (see [[1](https://github.com/evraplatform/XEM-dataset/blob/main/MVN_Whitepaper.pdf)])
 
 ![17 XSens MVN wireless sensors (orange) on the body](https://github.com/evraplatform/XEM-dataset/blob/main/Xsens.png?raw=true)
 ## Experimental protocol ##
