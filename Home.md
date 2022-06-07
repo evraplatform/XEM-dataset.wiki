@@ -18,13 +18,13 @@ For each category of movement, we captured motions with **neutral** emotion, as 
 # XEM dataset building #
 
 ## Data capture ##
-The 17 XSens MVN wireless sensors (orange) applied on the body (see figure) create the data on which the XEM dataset is constituted.
+The 17 XSens MVN wireless motion trackers (orange) applied on the body (see figure) create the data on which the XEM dataset is constituted. They are attached to the feet, lower legs, upper legs, pelvis, sternum, shoulders, head, upper arms, fore arms and hands.
 
 ![17 XSens MVN wireless sensors (orange) on the body](https://github.com/evraplatform/XEM-dataset/blob/main/Xsens.png?raw=true)
 ## Experimental protocol ##
 **10 participants**, Masters and PhD students from University of Evry Val d'Essonne have contributed to the building of this dataset.
 Each participant was wearing 1**7 XSens MVN wireless sensors** on the body as it is shown in the figure above, and was asked to repeat each of the **5 basic gestures 5 times**, with a specific basic emotion among **neutrality, happiness, sadness and anger**.
-To help the participants to express well their emotions, we played different musics corresponding to each situation, and we proposed scenarios presenting emotional situations. Each participant was asked to read the proposed scenario, take the time to feel the situation, and perform the action 5 times.
+To help the participants to express well their emotions, different musics corresponding to each situation were played, and different scenarios presenting emotional situations were proposed to the participant. Each participant was asked to read the proposed scenario, take the time to feel the situation, and perform the action 5 times.
 
 ## XEM dataset content ##
 
