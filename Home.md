@@ -28,6 +28,11 @@ To help the participants to express well their emotions, different musics corres
 
 ## XEM dataset content ##
 
+In the [**XEM dataset**](https://entrepot.ibisc.univ-evry.fr/f/7ad3192f97ef469faf4b/), you will find a  5 X 10 X 20 'short videos', for each of the 10 participants, where:
+* 5 = the number of actions (a),
+* 10 = the number of participants(p), 
+* 20 = the number of repetition(e)
+
 The 20 repetitions may be divided into 5 repetitions for one of the 4 basic emotions:
 * The first 5 examples are related to Anger emotion,
 * the second 5 examples are related to Neutrality emotion,
@@ -35,15 +40,7 @@ The 20 repetitions may be divided into 5 repetitions for one of the 4 basic emot
 * and the last 5 examples are related to Sadness.
 This means that there are 100 = 5(steps of the motion) X 4(basic emotions) X 5(repetition) videos for each participant.
 
-So in total we have 1000=10 X 100 'small videos'.
-
-In the [**XEM dataset**](https://entrepot.ibisc.univ-evry.fr/f/7ad3192f97ef469faf4b/), you will find a  5 X 10 X 20 'short videos', where:
-* 5 = the number of actions (a),
-* 10 = the number of participants(p), 
-* 20 = the number of repetition(e)
-
-
-The information of each video can be read by Data{a,p,e} in Matlab.
+The information of each 'small video' can be read by Data{a,p,e} in Matlab.
 In each example,
 * the first column shows the time,
 * columns 2 to 70 for show the three-dimensional coordinates of each joint of the body,
@@ -52,4 +49,3 @@ In each example,
 * the fourth 66 columns for the show the three-dimensional Euler angles,
 * and the last three columns show the center of mass of each movement.
 
-Its environment is MATLAB.
