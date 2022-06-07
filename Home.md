@@ -51,3 +51,6 @@ In each example,
 * the fourth 66 columns for the show the three-dimensional Euler angles,
 * and the last three columns show the center of mass of each movement.
 
+# References #
+[[1](https://www.researchgate.net/publication/324007368_Xsens_MVN_Consistent_Tracking_of_Human_Motion_Using_Inertial_Sensing?enrichId=rgreq-afa6cea2cd1f7559e72a4f029168a82b-XXX&enrichSource=Y292ZXJQYWdlOzMyNDAwNzM2ODtBUzo2MDgzNjQyNjIzNDI2NTdAMTUyMjA1Njc1MTU4Mw%3D%3D&el=1_x_3&_esc=publicationCoverPdf)] Martin Schepers, Matteo Giuberti, and Giovanni Bellusci **Xsens MVN: Consistent Tracking of Human Motion Using Inertial Sensing** Technical report, 2018.
+
