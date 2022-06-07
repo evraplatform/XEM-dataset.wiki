@@ -40,7 +40,9 @@ The 20 repetitions may be divided into 5 repetitions for one of the 4 basic emot
 * and the last 5 examples are related to Sadness.
 This means that there are 100 = 5(steps of the motion) X 4(basic emotions) X 5(repetition) videos for each participant.
 
-The information of each 'small video' can be read by Data{a,p,e} in Matlab.
+## XEM dataset content of a 'simple video' ##
+
+The information of each 'small video' can be indexed by {a,p,e}.
 In each example,
 * the first column shows the time,
 * columns 2 to 70 for show the three-dimensional coordinates of each joint of the body,
