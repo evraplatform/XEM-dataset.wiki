@@ -6,35 +6,42 @@ The XSens Expressive Motion (XEM) dataset is a dataset for detecting basic emoti
 The predefined actions are:
 1. dancing,
 2. moving,
-3. waving hands,
-4. stopping,
+3. stopping,
+4. waving hands,
 5. pointing.
 
 
-Each action is performed with one of the 4 different emotions:
-1. Anger,
-2. Neutrality,
-3. Happiness,
-4. Sadness.
+![The 5 basic gestures.](https://github.com/evraplatform/XEM-dataset/blob/main/5_basic_gestures.png?raw=true)
 
-== 
-It may be downloaded [here](https://entrepot.ibisc.univ-evry.fr/f/7ad3192f97ef469faf4b/)
-10 participants, Masters and PhD students from University of Evry Val d'Essonne chave contributed to the billduilg of this dataset.
-Each participant were asked to repeat each of the 5 gestures 5 times with a specific basic emotion. 
-This means that there are 100 = 5(steps of the motion) X 4(basic emotions) X 5(repetition) videos for each participant.
+For each category of movement, we captured motions with **neutral** emotion, as well as motions performed with 3 basic emotions: **anger**, **happiness**, **sadness**.
 
-So in total we have 1000=10 X 100 small videos.
+# XEM dataset building #
 
-In the [**XEM dataset**](https://entrepot.ibisc.univ-evry.fr/f/7ad3192f97ef469faf4b/), you will find a  5 X 10 X 20 'short videos', where:
-* 5 = the number of actions (a),
-* 10 = the number of participants(p), 
-* 20 = the number of repetition(e)
+## Data capture ##
+The 17 XSens MVN wireless sensors (orange) applied on the body (see figure) create the data on which the XEM dataset is constituted.
+
+![17 XSens MVN wireless sensors (orange) on the body](https://github.com/evraplatform/XEM-dataset/blob/main/Xsens.png?raw=true)
+## Experimental protocol ##
+**10 participants**, Masters and PhD students from University of Evry Val d'Essonne have contributed to the building of this dataset.
+Each participant was wearing 1**7 XSens MVN wireless sensors** on the body as it is shown in the figure above, and was asked to repeat each of the **5 basic gestures 5 times**, with a specific basic emotion among **neutrality, happiness, sadness and anger**.
+To help the participants to express well their emotions, we played different musics corresponding to each situation, and we proposed scenarios presenting emotional situations. Each participant was asked to read the proposed scenario, take the time to feel the situation, and perform the action 5 times.
+
+## XEM dataset content ##
 
 The 20 repetitions may be divided into 5 repetitions for one of the 4 basic emotions:
 * The first 5 examples are related to Anger emotion,
 * the second 5 examples are related to Neutrality emotion,
 * the third 5 repetitions are related to Happiness,
 * and the last 5 examples are related to Sadness.
+This means that there are 100 = 5(steps of the motion) X 4(basic emotions) X 5(repetition) videos for each participant.
+
+So in total we have 1000=10 X 100 'small videos'.
+
+In the [**XEM dataset**](https://entrepot.ibisc.univ-evry.fr/f/7ad3192f97ef469faf4b/), you will find a  5 X 10 X 20 'short videos', where:
+* 5 = the number of actions (a),
+* 10 = the number of participants(p), 
+* 20 = the number of repetition(e)
+
 
 The information of each video can be read by Data{a,p,e} in Matlab.
 In each example,
