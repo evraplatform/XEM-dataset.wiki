@@ -1,6 +1,6 @@
 **Welcome to the XEM-dataset wiki!**
 
-== Introduction ==
+# Introduction #
 The XSens Expressive Motion (XEM) dataset is a dataset for detecting basic emotions from body movements while performing a set of predefined actions.
 
 The predefined actions are:
