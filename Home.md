@@ -18,7 +18,7 @@ For each category of movement, we captured motions with **neutral** emotion, as 
 # XEM dataset building #
 
 ## Data capture ##
-The 17 XSens MVN Awinda wireless motion trackers (orange) applied on the body (see figure) create the data on which the XEM dataset is constituted. They are attached to the feet, lower legs, upper legs, pelvis, sternum, shoulders, head, upper arms, fore arms and hands. "Xsens MVN tracks the motion of the human body defined with a biomechanical model consisting of 23 segments, being the pelvis, L5(o), L3(o), T12(o), T8, neck(o), head, shoulders, upper arms, lower arms, hands, upper legs, lower legs, feet and toes(o). The segments indicated with a (o) do not have a sensor attached and their movement is estimated by combining the information of connected segments and the biomechanical model." (see [[1](https://github.com/evraplatform/XEM-dataset/blob/main/MVN_Whitepaper.pdf)])
+The 17 XSens MVN Awinda wireless motion trackers (orange) applied on the body (see figure) create the data on which the XEM dataset is constituted. They are attached to the feet, lower legs, upper legs, pelvis, sternum, shoulders, head, upper arms, fore arms and hands. "Xsens MVN tracks the motion of the human body defined with a biomechanical model consisting of 23 segments, being the pelvis, L5(o), L3(o), T12(o), T8, neck(o), head, shoulders, upper arms, lower arms, hands, upper legs, lower legs, feet and toes(o). The segments indicated with a (o) do not have a sensor attached, and their movement is estimated by combining the information of connected segments and the biomechanical model." (see [[1](https://github.com/evraplatform/XEM-dataset/blob/main/MVN_Whitepaper.pdf)])
 
 ![17 XSens MVN wireless sensors (orange) on the body](https://github.com/evraplatform/XEM-dataset/blob/main/Xsens.png?raw=true)
 ## Experimental protocol ##
@@ -50,6 +50,9 @@ In each example,
 * the third 69 columns show the three-dimensional angular velocity of the joint,
 * the fourth 66 columns for the show the three-dimensional Euler angles,
 * and the last three columns show the center of mass of each movement.
+
+# Download #
+The XEM dataset may be downloaded [**here**](https://entrepot.ibisc.univ-evry.fr/f/7ad3192f97ef469faf4b/).
 
 # References #
 [[1](https://www.researchgate.net/publication/324007368_Xsens_MVN_Consistent_Tracking_of_Human_Motion_Using_Inertial_Sensing?enrichId=rgreq-afa6cea2cd1f7559e72a4f029168a82b-XXX&enrichSource=Y292ZXJQYWdlOzMyNDAwNzM2ODtBUzo2MDgzNjQyNjIzNDI2NTdAMTUyMjA1Njc1MTU4Mw%3D%3D&el=1_x_3&_esc=publicationCoverPdf)] Martin Schepers, Matteo Giuberti, and Giovanni Bellusci **Xsens MVN: Consistent Tracking of Human Motion Using Inertial Sensing** Technical report, 2018. DOI: 10.13140/RG.2.2.22099.07205
