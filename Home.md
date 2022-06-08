@@ -55,8 +55,8 @@ In each example,
 The XEM dataset may be downloaded [**here**](https://entrepot.ibisc.univ-evry.fr/f/8381b3d535294be18c5d/).
 
 # References #
-[[1](https://www.researchgate.net/publication/324007368_Xsens_MVN_Consistent_Tracking_of_Human_Motion_Using_Inertial_Sensing?enrichId=rgreq-afa6cea2cd1f7559e72a4f029168a82b-XXX&enrichSource=Y292ZXJQYWdlOzMyNDAwNzM2ODtBUzo2MDgzNjQyNjIzNDI2NTdAMTUyMjA1Njc1MTU4Mw%3D%3D&el=1_x_3&_esc=publicationCoverPdf)] Martin Schepers, Matteo Giuberti, and Giovanni Bellusci **Xsens MVN: Consistent Tracking of Human Motion Using Inertial Sensing** Technical report, 2018. DOI: 10.13140/RG.2.2.22099.07205
+[[1](https://www.researchgate.net/publication/324007368_Xsens_MVN_Consistent_Tracking_of_Human_Motion_Using_Inertial_Sensing?enrichId=rgreq-afa6cea2cd1f7559e72a4f029168a82b-XXX&enrichSource=Y292ZXJQYWdlOzMyNDAwNzM2ODtBUzo2MDgzNjQyNjIzNDI2NTdAMTUyMjA1Njc1MTU4Mw%3D%3D&el=1_x_3&_esc=publicationCoverPdf)] Martin Schepers, Matteo Giuberti, and Giovanni Bellusci **Xsens MVN: Consistent Tracking of Human Motion Using Inertial Sensing** Technical report, 2018. DOI: [**10.13140/RG.2.2.22099.07205**](https://doi.org/10.13140/RG.2.2.22099.07205)
 
-[[2](https://hal.archives-ouvertes.fr/IBISC/hal-01971017)] Insaf Ajili, Zahra Ramezanpanah, Malik Mallem, Jean-Yves Didier **Expressive motions recognition and analysis with learning and statistical methods** Multimedia Tools and Applications 78(12):16575--16600, June 2019. DOI: 10.1007/s11042-018-6893-5
+[[2](https://hal.archives-ouvertes.fr/IBISC/hal-01971017)] Insaf Ajili, Zahra Ramezanpanah, Malik Mallem, Jean-Yves Didier **Expressive motions recognition and analysis with learning and statistical methods** Multimedia Tools and Applications 78(12):16575--16600, June 2019. DOI: [**10.1007/s11042-018-6893-5**](https://doi.org/10.1007/s11042-018-6893-5)
 
 
