@@ -53,7 +53,7 @@ Each 'small video' is a matrix **M<sub>{a,p,e}</sub>** where **each column** is 
 * the fourth 66 columns for the show the three-dimensional Euler angles,
 * and the last three columns show the center of mass of each movement.
 
-Each line _**i**_ of the matrix **M** represents a frame of the 'small video' taken at time M<sub>{a,p,e}</sub>(**_i_**,_**1**_)
+**Each line** _**i**_ of the matrix **M<sub>{a,p,e}</sub>** represents a frame of the 'small video' taken at time M<sub>{a,p,e}</sub>(**_i_**,_**1**_). Thus, each line i of the matrix **M<sub>{a,p,e}</sub>** is a frame taken at time **M<sub>{a,p,e}</sub>(i,0)**
 
 # Download #
 The XEM dataset may be downloaded [**here**](https://entrepot.ibisc.univ-evry.fr/f/8381b3d535294be18c5d/).
