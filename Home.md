@@ -45,13 +45,14 @@ This means that there are 100 = 5(steps of the motion) X 4(basic emotions) X 5(r
 ## XEM dataset content of a 'short video' ##
 
 The information of each 'small video' can be indexed by {a,p,e}.
-In each example,
+Each 'small video' is a matrix M_{a,p,e} where **each column** is decomposed as follows
 * the first column shows the time,
 * columns 2 to 70 for show the three-dimensional coordinates of each joint of the body,
 * the next 69 columns show the three-dimensional linear velocity of the joint,
 * the third 69 columns show the three-dimensional angular velocity of the joint,
 * the fourth 66 columns for the show the three-dimensional Euler angles,
 * and the last three columns show the center of mass of each movement.
+Each line _**i**_ of the matrix represents a frame of the 'small video' taken at time M_{a,p,e}(**_i_**,_**1**_)
 
 # Download #
 The XEM dataset may be downloaded [**here**](https://entrepot.ibisc.univ-evry.fr/f/8381b3d535294be18c5d/).
