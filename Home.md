@@ -56,7 +56,7 @@ Each 'small video' is a matrix **M<sub>{a,p,e}</sub>** where **each column** is 
 **Each line** _**i**_ of the matrix **M<sub>{a,p,e}</sub>** represents a frame of the 'small video' taken at time M<sub>{a,p,e}</sub>(**_i_**,_**1**_). 
 Thus, each line i of the matrix **M<sub>{a,p,e}</sub>** is a frame taken at time **M<sub>{a,p,e}</sub>(i,0)**, which length is 4X69+1=277
 
-
+![Small video indexed by {a,p,e}](https://github.com/evraplatform/XEM-dataset/blob/main/small_video.png)
 
 # Download #
 The XEM dataset may be downloaded [**here**](https://entrepot.ibisc.univ-evry.fr/f/8381b3d535294be18c5d/).
