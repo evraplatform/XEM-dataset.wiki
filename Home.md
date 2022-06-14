@@ -54,7 +54,7 @@ Each 'small video' is a matrix **M<sub>{a,p,e}</sub>** where **each column** is 
 * and the last three columns show the center of mass of each movement.
 
 **Each line** _**i**_ of the matrix **M<sub>{a,p,e}</sub>** represents a frame of the 'small video' taken at time M<sub>{a,p,e}</sub>(**_i_**,_**1**_). 
-Thus, each line i of the matrix **M<sub>{a,p,e}</sub>** is a frame taken at time **M<sub>{a,p,e}</sub>(i,0)**, which length is 4X69+1=277
+Thus, each line j of the matrix **M<sub>{a,p,e}</sub>** is a frame taken at time **M<sub>{a,p,e}</sub>(j,1)**, which length is 4X69+1=277
 
 ![Small video indexed by {a,p,e}](https://github.com/evraplatform/XEM-dataset/blob/main/small_video.png)
 
