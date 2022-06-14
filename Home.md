@@ -42,7 +42,7 @@ The 20 repetitions may be divided into 5 repetitions for one of the 4 basic emot
 * and the last 5 examples are related to Sadness.
 This means that there are 100 = 5(steps of the motion) X 4(basic emotions) X 5(repetition) videos for each participant.
 
-## XEM dataset content of a 'short video' ##
+## XEM dataset content of a 'small video' ##
 
 The information of each 'small video' can be indexed by {a,p,e}.
 Each 'small video' is a matrix **M<sub>{a,p,e}</sub>** where **each column** is decomposed as follows
@@ -54,7 +54,7 @@ Each 'small video' is a matrix **M<sub>{a,p,e}</sub>** where **each column** is 
 * and the last three columns show the center of mass of each movement.
 
 **Each line** _**i**_ of the matrix **M<sub>{a,p,e}</sub>** represents a frame of the 'small video' taken at time M<sub>{a,p,e}</sub>(**_i_**,_**1**_). 
-Thus, each line i of the matrix **M<sub>{a,p,e}</sub>** is a frame taken at time **M<sub>{a,p,e}</sub>(i,0)**.
+Thus, each line i of the matrix **M<sub>{a,p,e}</sub>** is a frame taken at time **M<sub>{a,p,e}</sub>(i,0)**, which length is 4X69+1=277
 
 
 
