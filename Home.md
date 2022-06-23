@@ -8,8 +8,8 @@ The XSens Expressive Motion (XEM) dataset is a dataset for detecting basic emoti
 The predefined actions are:
 1. dancing,
 2. moving hands up,
-3. stopping,
-4. waving hands,
+3. waving hands,
+4. stopping,
 5. pointing.
 
 
