@@ -71,6 +71,6 @@ Each 'small video' is a matrix **M<sub>{a,p,e}</sub>** where **each column** is 
 [[2](https://hal.archives-ouvertes.fr/IBISC/hal-01971017)] Insaf Ajili, Zahra Ramezanpanah, Malik Mallem, Jean-Yves Didier **Expressive motions recognition and analysis with learning and statistical methods** Multimedia Tools and Applications 78(12):16575--16600, June 2019. DOI: [**10.1007/s11042-018-6893-5**](https://doi.org/10.1007/s11042-018-6893-5)
 
 [[3](https://github.com/evraplatform/XEM-dataset/blob/main/1Jourlin-Roussel.pdf)] Alice Jourlin, [**Interactions Homme-NAO à travers
-des gestes emprunts d’émotions (in French)**](https://github.com/evraplatform/XEM-dataset/blob/main/1Jourlin-Roussel.pdf) Mémoire de stage RVSI 2018)
+des gestes emprunts d’émotions (in French)**](https://github.com/evraplatform/XEM-dataset/blob/main/1Jourlin-Roussel.pdf) Mémoire de stage RVSI 2018.
 
 
