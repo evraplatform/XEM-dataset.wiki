@@ -61,7 +61,7 @@ Each 'small video' is a matrix **M<sub>{a,p,e}</sub>** where **each column** is 
 
 # Download #
 
-* The XEM dataset may be downloaded at [**recherche.data.gouv.fr sur le DOI: 10.57745/GZQCOY**](https://doi.org/10.57745/GZQCOY).
+* The XEM dataset may be downloaded at [**recherche.data.gouv.fr at DOI: 10.57745/GZQCOY**](https://doi.org/10.57745/GZQCOY).
 * MATLAB Tool to view a 'small video' indexed by {a,p,e} may be downloaded [**here**](https://entrepot.ibisc.univ-evry.fr/f/12239d397e094bb29969/).
 * [Example of a video made by the MATLAB tool](https://youtu.be/FonITGDpJZg)
 
