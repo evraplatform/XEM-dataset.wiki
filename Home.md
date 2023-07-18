@@ -32,7 +32,7 @@ To help the participants to express well their emotions, different musics corres
 
 ## XEM dataset content ##
 
-In the [**XEM dataset**](https://entrepot.ibisc.univ-evry.fr/f/8381b3d535294be18c5d/) [[2](https://hal.archives-ouvertes.fr/IBISC/hal-01971017)], you will find a  5 X 10 X 20 'short videos', for each of the 10 participants, where:
+In the [**XEM dataset**](https://entrepot.ibisc.univ-evry.fr/f/8381b3d535294be18c5d/) [[2](https://hal.archives-ouvertes.fr/IBISC/hal-01971017)], you will find a  5 X 10 X 20 'XEM Data Over Time' sequences, for each of the 10 participants, where:
 * 5 = the number of actions (a),
 * 10 = the number of participants(p), 
 * 20 = the number of repetition(e)
@@ -42,12 +42,12 @@ The 20 repetitions may be divided into 5 repetitions for one of the 4 basic emot
 * the second 5 examples are related to Neutrality emotion,
 * the third 5 repetitions are related to Happiness,
 * and the last 5 examples are related to Sadness.
-This means that there are 100 = 5(steps of the motion) X 4(basic emotions) X 5(repetition) videos for each participant.
+This means that there are 100 = 5(steps of the motion) X 4(basic emotions) X 5(repetition) XEM Data Over Time sequences for each participant.
 
-## XEM dataset content of a 'small video' ##
+## XEM dataset content of a 'XEM Data Over Time sequence' ##
 
-The information of each 'small video' can be indexed by {a,p,e}.
-Each 'small video' is a matrix **M<sub>{a,p,e}</sub>** where **each column** is decomposed as follows
+The information of each 'XEM Data Over Time sequence' can be indexed by {a,p,e}.
+Each 'XEM Data Over Time sequence' is a matrix **M<sub>{a,p,e}</sub>** where **each column** is decomposed as follows
 * the first column shows the time,
 * columns 2 to 70 for show the three-dimensional coordinates of each joint of the body,
 * the next 69 columns show the three-dimensional linear velocity of the joint,
@@ -55,14 +55,14 @@ Each 'small video' is a matrix **M<sub>{a,p,e}</sub>** where **each column** is 
 * the fourth 66 columns for the show the three-dimensional Euler angles,
 * and the last three columns show the center of mass of each movement.
 
-**Each line** _**j**_ of the matrix **M<sub>{a,p,e}</sub>** represents a frame of the 'small video' taken at time M<sub>{a,p,e}</sub>(**_j_**,_**1**_), which length is 4X69+1=277.
+**Each line** _**j**_ of the matrix **M<sub>{a,p,e}</sub>** represents a frame of the 'XEM Data Over Time sequence' taken at time M<sub>{a,p,e}</sub>(**_j_**,_**1**_), which length is 4X69+1=277.
 
 ![Small video indexed by {a,p,e}](https://github.com/evraplatform/XEM-dataset/blob/main/small_video.png)
 
 # Download #
 
 * The XEM dataset may be downloaded at [**recherche.data.gouv.fr at DOI: 10.57745/GZQCOY**](https://doi.org/10.57745/GZQCOY).
-* MATLAB Tool to view a 'small video' indexed by {a,p,e} may be downloaded [**here**](https://entrepot.ibisc.univ-evry.fr/f/12239d397e094bb29969/).
+* MATLAB Tool to view a 'XEM Data Over Time sequence' indexed by {a,p,e} may be downloaded [**here**](https://entrepot.ibisc.univ-evry.fr/f/12239d397e094bb29969/).
 * [Example of a video made by the MATLAB tool](https://youtu.be/FonITGDpJZg)
 
 # References #
