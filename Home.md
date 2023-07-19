@@ -55,7 +55,7 @@ Each 'XEM Data Over Time sequence' is a matrix **M<sub>{a,p,e}</sub>** where **e
 * the fourth 66 columns for the show the three-dimensional Euler angles,
 * and the last three columns show the center of mass of each movement.
 
-**Each line** _**j**_ of the matrix **M<sub>{a,p,e}</sub>** represents a frame of the 'XEM Data Over Time sequence' taken at time M<sub>{a,p,e}</sub>(**_j_**,_**1**_), which length is 4X69+1=277.
+**Each line** _**j**_ of the matrix **M<sub>{a,p,e}</sub>** represents a frame of the 'XEM Data Over Time sequence' taken at time M<sub>{a,p,e}</sub>(**_j_**,_**i**_), which length is 4X69+1=277.
 
 ![Small video indexed by {a,p,e}](https://github.com/evraplatform/XEM-dataset/blob/main/XEM_Data_Over_Time_sequence.jpg)
 
