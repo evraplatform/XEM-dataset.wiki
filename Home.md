@@ -32,7 +32,7 @@ To help the participants to express well their emotions, different musics corres
 
 ## XEM dataset content ##
 
-In the [**XEM dataset**](https://entrepot.ibisc.univ-evry.fr/f/8381b3d535294be18c5d/) [[2](https://hal.archives-ouvertes.fr/IBISC/hal-01971017)], you will find a  5 X 10 X 20 'XEM Data Over Time' sequences, for each of the 10 participants, where:
+In the [**XEM dataset**](https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/GZQCOY) [[2](https://hal.archives-ouvertes.fr/IBISC/hal-01971017)], you will find a  5 X 10 X 20 'XEM Data Over Time' sequences, for each of the 10 participants, where:
 * 5 = the number of actions (a),
 * 10 = the number of participants(p), 
 * 20 = the number of repetition(e)
@@ -57,7 +57,7 @@ Each 'XEM Data Over Time sequence' is a matrix **M<sub>{a,p,e}</sub>** where **e
 
 **Each line** _**j**_ of the matrix **M<sub>{a,p,e}</sub>** represents a frame of the 'XEM Data Over Time sequence' taken at time j. Then length of M<sub>{a,p,e}</sub>(**_j_**) is 4X69+1=277.
 
-![Small video indexed by {a,p,e}](https://github.com/evraplatform/XEM-dataset/blob/main/XEM_Data_Over_Time_sequence.jpg)
+![Small video indexed by {a,p,e}](https://github.com/evraplatform/XEM-dataset/blob/main/XEM_Data_Over_Time_sequence_gr.jpg)
 
 # Download #
 
