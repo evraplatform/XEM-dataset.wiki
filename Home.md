@@ -26,7 +26,7 @@ The 17 XSens MVN Awinda wireless motion trackers (orange) applied on the body (s
 ![23 segments on the body](https://github.com/evraplatform/XEM-dataset/blob/main/xsens_mvn_segments_trackers.png)
 
 ## Experimental protocol ##
-**10 participants**, Masters and PhD students from University of Evry Val d'Essonne have contributed to the building of this dataset.
+**10 participants**, Masters and PhD students from University of Evry have contributed to the building of this dataset.
 Each participant was wearing 1**7 XSens MVN wireless sensors** on the body as it is shown in the figure above, and was asked to repeat each of the **5 basic gestures 5 times**, with a specific basic emotion among **neutrality, happiness, sadness and anger**.
 To help the participants to express well their emotions, different musics corresponding to each situation were played, and different scenarios presenting emotional situations were proposed to the participant. Each participant was asked to read the proposed scenario, take the time to feel the situation, and perform the action 5 times.
 
